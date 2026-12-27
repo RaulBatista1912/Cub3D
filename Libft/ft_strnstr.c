@@ -44,7 +44,7 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 
 int	main()
 {
-	printf("%s\n", ft_strnstr("bbbbbbbbbcacabbbbbbbbbbbb", "caca", 30));
+	printf("%s\n", ft_strnstr("aaaaaaaaahelloaaaaaaaaaaa", "hello", 30));
 	return (0);
 }
 */
