@@ -34,7 +34,7 @@ int	main()
 
 	char *total = ft_memchr(str, i, 30);
 	if (total == NULL)
-		printf("pas trouve connard\n");
+		printf("pas trouve\n");
 	else
 		printf("%c,%ld\n", i, total - str);
 	return (0);
