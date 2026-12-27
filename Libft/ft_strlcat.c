@@ -40,8 +40,8 @@ size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
 
 int	main()
 {
-	char dest[20] = "caca";
-	const char *src = "pipi";
+	char dest[20] = "Hello";
+	const char *src = "World";
 	size_t total = ft_strlcat(dest, src, 8);
 
 	printf("%s\n", dest);
