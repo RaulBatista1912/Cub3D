@@ -49,7 +49,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 
 int	main()
 {
-	printf("%s\n", ft_strtrim("123caca312", "231"));
+	printf("%s\n", ft_strtrim("123hello312", "231"));
 	return (0);
 }
 */
