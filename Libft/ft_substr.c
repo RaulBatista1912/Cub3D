@@ -37,7 +37,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 
 int	main()
 {
-	printf("%s\n", ft_substr("aaaacaca", 4, 10));
+	printf("%s\n", ft_substr("aaaahello", 4, 10));
 	return (0);
 }
 */
